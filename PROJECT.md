@@ -1,0 +1,194 @@
+# WAI COOL REFRIGERATION SERVICE — fridgeservice.repair
+
+Project archive. Last updated: 2026-12-06
+
+---
+
+## Identity
+
+| Field | Value |
+|---|---|
+| Company | WAI COOL REFRIGERATION SERVICE |
+| Chinese | 冰箱雪柜专业维修 |
+| Domain | https://fridgeservice.repair |
+| www | https://www.fridgeservice.repair → 308 redirect to apex |
+| Phone | 018-244 9286 (WAI) |
+| WhatsApp | https://wa.link/d617ui → wa.me/60182449286 (prefilled: "Hi, my fridge problem as below") |
+| Email | waicool.9286@gmail.com |
+| Service area | Kuala Lumpur & Selangor |
+| Business address | **NOT SUPPLIED** — deliberately omitted from the site and from schema |
+| Years in business | **NOT SUPPLIED** — no figure stated anywhere |
+
+### Contact block
+
+`018-244 9286` is the only contact. Displayed in header, hero yellow banner,
+mid-page CTA and footer. Every WhatsApp CTA uses the owner-supplied short link
+`https://wa.link/d617ui` (not a hand-built wa.me URL).
+
+---
+
+## Hosting & repo
+
+| Item | Value |
+|---|---|
+| Local folder | `C:\Users\Lawrence PA\Desktop\waicool-fridgeservice` |
+| GitHub | https://github.com/lawrencew7729-collab/waicool-fridgeservice (public) |
+| Branch | `master` |
+| Vercel project | `waicool-fridgeservice` |
+| Project ID | `prj_i6CQxDrVhziZloex0TExZGvq1wfX` |
+| Team ID | `team_zYcaTVVBfNNI7QeVpwABxkan` |
+| Registrar | Vercel (Name.com backend), nameservers ns1/ns2.vercel-dns.com |
+| Domain registered | 2026-12-06, expires 2027-12-06 |
+
+### Deploy procedure
+
+```bash
+cd "C:\Users\Lawrence PA\Desktop\waicool-fridgeservice"
+python build.py                          # regenerate all HTML from build.py
+git add -A && git commit -m "..." && git push origin master
+export VERCEL_TELEMETRY_DISABLED=1
+npx vercel deploy --prod --yes
+```
+
+CLI deploy is the reliable path — run it after every push.
+
+---
+
+## Architecture
+
+**Generator-based.** `build.py` is the single source of truth. It renders
+`index.html` + 5 service pages + `sitemap.xml` + `robots.txt` + `llms.txt`.
+Never hand-edit the generated HTML — edit `build.py` and re-run it.
+
+- **CSS**: Tailwind CDN 3.4.17 (play CDN)
+- **Icons**: Lucide 0.263.0 (CDN)
+- **Font**: Poppins (Google Fonts)
+- **Brand colours**: `#1a237e` deep blue primary, `#283593` gradient, `#facc15` yellow CTA banner
+  (inherited from the sibling PALAIS BUILDERS site so the family looks consistent)
+- **Images**: self-hosted in `assets/` (no external image host)
+
+### Page map
+
+| URL | File | Role |
+|---|---|---|
+| `/` | `index.html` | Home — "commercial fridge repair KL" |
+| `/commercial-fridge-repair/` | `commercial-fridge-repair/index.html` | Upright / 2-door / 4-door / undercounter |
+| `/display-chiller-repair/` | `display-chiller-repair/index.html` | Cake showcases, beverage chillers, deli counters |
+| `/chest-freezer-repair/` | `chest-freezer-repair/index.html` | Chest freezers, ice cream / gelato |
+| `/fridge-gas-leak-repair/` | `fridge-gas-leak-repair/index.html` | Refrigerant leak + top-up |
+| `/compressor-repair/` | `compressor-repair/index.html` | Compressor, thermostat, control, fan |
+
+### File map
+
+```
+waicool-fridgeservice/
+├── build.py                 (generator — the source of truth)
+├── index.html               (generated)
+├── <5 service dirs>/index.html
+├── sitemap.xml robots.txt llms.txt   (generated)
+├── PROJECT.md
+└── assets/
+    ├── logo.png             (560x556, transparent, cropped + quantised)
+    ├── icon-512.png         (square, for og:image)
+    ├── apple-touch-icon.png (180x180)
+    ├── favicon-64.png
+    ├── equipment-range.jpg  (owner's banner: display chiller, chest freezer, 4-door, etc.)
+    └── whatsapp.png
+```
+
+---
+
+## SEO strategy (as built)
+
+### Why a keyword domain instead of the brand name
+
+The brand domain was not obtainable, so the site owns `fridgeservice.repair` —
+the domain itself carries "fridge service" + "repair". The brand name is still
+carried prominently on every page (`WAI COOL` in H1/header/footer), so the site
+builds brand recognition while the domain captures the category search.
+
+### The 5 service pages are the real SEO asset — not extra domains
+
+**Do not buy more domains pointing at this site.** Multiple domains serving the
+same content is duplicate content / doorway-site territory and gets discounted
+or penalised.
+
+One domain + genuinely distinct service pages is the correct structure:
+
+- each page targets a different long-tail query cluster
+  (`four door chiller repair`, `cake showcase fogging`, `chest freezer not
+  freezing`, `fridge gas leak`, `compressor replacement`)
+- each page has unique body copy, its own symptom table, its own FAQ
+- all 5 are linked from every page footer and from the home page cards
+
+### Pages are visible, not hidden
+
+The service pages must stay crawlable and linked. Hiding pages from users while
+serving them to Google is cloaking. They are simply not the hero offer on the
+home page — the home page sells the overall service, the sub-pages catch the
+specific problem searches.
+
+### On-page
+
+| Item | Value |
+|---|---|
+| Canonical | self-referencing on every page |
+| Schema | one `@graph` per page: `LocalBusiness` + `WebSite` + `WebPage` (+ `BreadcrumbList` + `Service` + `FAQPage` on sub-pages) |
+| FAQ | visible `<details>` accordion, schema generated from the same list — counts are asserted equal at build time |
+| Malay keywords | footer line: *servis peti sejuk komersial, baiki chiller, freezer tidak sejuk, tambah gas peti sejuk*; intro line on home |
+| Internal links | home → 5 services; every service → 3 related services; footer → all 5 |
+| `llms.txt` | present, lists all 6 pages with descriptions |
+| Sentry/analytics | none |
+
+### Facts deliberately NOT published (do not add without owner confirmation)
+
+| Field | Why omitted |
+|---|---|
+| Business address | Not supplied. Also omitted from schema — a wrong address misplaces the map pin. |
+| Years in business | Not supplied. The sibling PALAIS site says 17 years; that figure has **not** been confirmed for WAI COOL. |
+| Repair prices | Not supplied. Site says "quoted after inspection". |
+| Opening hours | Not supplied. `openingHoursSpecification` deliberately absent from schema. |
+| Warranty period | Written as "stated on your invoice" — no number invented. |
+| Customer reviews / rating | None invented; no `aggregateRating`. |
+
+---
+
+## TODO / not done
+
+| Item | Owner | Note |
+|---|---|---|
+| Google Search Console property + verification meta tag | Lawrence | Placeholder comment sits in `build.py` render_page head |
+| Google Business Profile | Lawrence | Biggest ranking lever for local service search |
+| Confirm service area (is it only KL/Selangor, or also Negeri Sembilan?) | Lawrence / WAI | Currently stated as KL & Selangor |
+| Business address (if there is a workshop) | WAI | Needed for GBP anyway |
+| Years in business | WAI | Only if true — do not copy PALAIS's 17 |
+| Repair price list | WAI | Optional; adds trust and long-tail value |
+| Confirm cold room / walk-in chiller is in scope | WAI | Not claimed on the site until confirmed |
+| Real job photos | WAI | Current imagery is the owner's advertising banner |
+
+---
+
+## Gotchas learned
+
+1. **`loading="lazy"` images report `naturalWidth === 0`** until scrolled into
+   view — expected, not a broken image. Scroll before asserting in tests.
+   (Same pitfall as the PALAIS site.)
+2. **The owner's banner image is 865px wide and has its own logo + phone number
+   burned in.** It is capped at `max-w-2xl` so it stays sharp, but it is a
+   stop-gap until real job photos arrive.
+3. **`vercel domains add` does not set the www redirect.** Adding
+   `www.<domain>` to a project gives it a 200, not a 308. To mirror the PALAIS
+   setup, PATCH the project domain:
+   ```bash
+   curl -X PATCH "https://api.vercel.com/v9/projects/<projectId>/domains/www.<domain>?teamId=<teamId>" \
+     -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" \
+     -d '{"redirect":"<domain>","redirectStatusCode":308}'
+   ```
+   CLI auth token lives at
+   `%APPDATA%\xdg.data\com.vercel.cli\auth.json` (`token` field).
+4. **A freshly bought Vercel domain needs ~1–2 minutes** before the apex
+   resolves; `curl` returns 000 in the interim. Do not treat it as a failure.
+5. **Sibling site relationship.** `fridgeservice.repair` (WAI COOL) shares a
+   phone network with PALAIS BUILDERS (`roofleakingkl.com`, Mr Lim
+   011-1083 8688) and the two `aircondservice*` sites. Those other two aircond
+   domains are NOT hosted on this Vercel account — they are GoDaddy + mschosting.
