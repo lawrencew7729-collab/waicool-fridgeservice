@@ -51,7 +51,7 @@ PAGES.append(dict(
     og_title="Commercial Fridge &amp; Chiller Repair KL &amp; Selangor | WAI COOL",
     h1=None,
     hero_eyebrow="Commercial Refrigeration Specialist",
-    hero_h2="Commercial Fridge &amp; Chiller Repair That Keeps Your Business Cold.",
+    hero_h2="Commercial Fridge &amp; Chiller Repair in Klang Valley",
     hero_slogan="Your stock stays cold. Your business stays open.",
     hero_sub="On-site repair for restaurants, cafes, bakeries, shops and supermarkets",
     nav_active="",
@@ -78,6 +78,26 @@ PAGES.append(dict(
          "Yes, our repair work carries a warranty. The exact period depends on the part and the job — we state it on the invoice so it is in writing, not a verbal promise."),
     ],
     sections=[
+        dict(kind="cards", id="services",
+             h3="What We Repair",
+             lead="Tap the picture that matches your problem.",
+             banner=True,
+             cards=[
+                ("/commercial-fridge-repair/", "refrigerator", "Commercial Fridge Repair",
+                 "Two-door, four-door and undercounter kitchen fridges.", "job-21.jpg"),
+                ("/display-chiller-repair/", "store", "Display Chiller &amp; Showcase Repair",
+                 "Cake showcases, beverage glass-door chillers, deli counters.", "job-04.jpg"),
+                ("/chest-freezer-repair/", "package", "Chest Freezer Repair",
+                 "Chest freezers, ice cream and gelato display freezers.", "job-24.jpg"),
+                ("/fridge-gas-leak-repair/", "wind", "Gas Leak &amp; Refrigerant Top-Up",
+                 "Running but not cold. We find the leak, not just top up gas.", "job-06.jpg"),
+                ("/compressor-repair/", "settings", "Compressor &amp; Control Repair",
+                 "Compressor, thermostat, defrost timer, control board, fan motor.", "job-15.jpg"),
+             ]),
+        dict(kind="gallery", id="gallery",
+             h3="All About Your Fridge — Real Jobs, Real Repairs",
+             lead="These are our own on-site photos, not stock images. Compressor swaps, gas leaks, control boards, display chillers, chest freezers — the actual work, in shops and kitchens around Klang Valley.",
+             note="Photos taken on the job. Customer premises are not named."),
         dict(kind="intro", id="company-intro",
              paras=[
                 "When a commercial fridge goes down, the clock starts immediately. Milk, meat, seafood, cakes, chilled drinks — every hour of lost temperature is money off your bottom line. WAI COOL REFRIGERATION SERVICE exists for exactly that problem: fast, honest on-site repair of commercial refrigeration in Kuala Lumpur and Selangor.",
@@ -85,28 +105,6 @@ PAGES.append(dict(
                 "No sales pitch, no upselling of a new unit when a repair will do. We find the actual fault, tell you what it costs, and fix it.",
              ],
              my="Khidmat pembaikan peti sejuk komersial, chiller dan freezer di Kuala Lumpur dan Selangor. Datang ke premis anda, periksa dahulu, sebut harga sebelum kerja bermula."),
-        dict(kind="cards", id="services",
-             h3="What We Repair",
-             lead="Every category below has its own page with the symptoms, causes and what we actually check. Tap the one that matches your problem.",
-             cards=[
-                ("/commercial-fridge-repair/", "refrigerator", "Commercial Fridge Repair",
-                 "Upright stainless steel units, two-door and four-door kitchen fridges, undercounter chillers. The workhorse of your kitchen, and the one that hurts most when it stops."),
-                ("/display-chiller-repair/", "store", "Display Chiller &amp; Showcase Repair",
-                 "Curved glass cake showcases, beverage glass-door chillers, deli counters and open display units. Fogging, warm shelves and failed lighting."),
-                ("/chest-freezer-repair/", "package", "Chest Freezer Repair",
-                 "Chest freezers, ice cream cabinets and gelato display freezers. Not freezing, icing up, or running non-stop."),
-                ("/fridge-gas-leak-repair/", "wind", "Gas Leak &amp; Refrigerant Top-Up",
-                 "Running but not cold is usually gas. We pressure-test and leak-detect the circuit first, because topping up a leaking system just buys you a few weeks."),
-                ("/compressor-repair/", "settings", "Compressor &amp; Control Repair",
-                 "Compressor testing and replacement, thermostat, defrost timer, control board and fan motor faults."),
-             ]),
-        dict(kind="gallery", id="gallery",
-             h3="All About Your Fridge — Real Jobs, Real Repairs",
-             lead="These are our own on-site photos, not stock images. Compressor swaps, gas leaks, control boards, display chillers, chest freezers — the actual work, in shops and kitchens around Klang Valley.",
-             note="Photos taken on the job. Customer premises are not named."),
-        dict(kind="equipment", id="equipment",
-             h3="Equipment We Service",
-             lead="If it is commercial refrigeration and it plugs into a wall, it is probably on this list."),
         dict(kind="why", id="why-us",
              h3="Why Businesses Call Us Back",
              items=[
@@ -796,15 +794,24 @@ def render_section(s):
 
     if k == "cards":
         cards = ""
-        for href, icon, title, body in s["cards"]:
-            cards += f'''<a href="{href}" class="block rounded-xl bg-gray-50 p-5 border border-gray-200 hover:border-[#1a237e] hover:shadow-md transition">
+        for href, icon, title, body, photo in s["cards"]:
+            cards += f'''<a href="{href}" class="block rounded-xl bg-white border border-gray-200 hover:border-[#1a237e] hover:shadow-md transition overflow-hidden">
+       <img src="/assets/jobs/{photo}" alt="{title} - WAI COOL on-site job photo" width="320" height="320" loading="lazy" class="w-full h-40 sm:h-48 object-cover">
+       <div class="p-4">
        <div class="flex items-center gap-2 mb-2"><i data-lucide="{icon}" style="width:22px;height:22px;color:#1a237e"></i><p class="font-bold text-[#1a237e] text-base">{title}</p></div>
        <p class="text-gray-600 text-sm leading-relaxed">{body}</p>
        <p class="text-[#1a237e] text-xs font-bold mt-3">Read more &rarr;</p>
+       </div>
       </a>'''
+        banner = ""
+        if s.get("banner"):
+            banner = f'''<div class="mb-6 rounded-xl overflow-hidden shadow-lg bg-white max-w-2xl mx-auto">
+      <img src="/assets/equipment-range.jpg" alt="Commercial refrigeration equipment WAI COOL repairs - display chiller, chest freezer, four door stainless steel fridge" class="w-full h-auto" loading="lazy">
+     </div>'''
         return f'''<section class="max-w-4xl mx-auto px-6 py-10">
     <h3 class="text-2xl font-bold text-[#1a237e] mb-3">{s["h3"]}</h3>
     <p class="text-gray-600 text-sm mb-6">{s["lead"]}</p>
+    {banner}
     <div id="{sid}" class="grid grid-cols-1 sm:grid-cols-2 gap-4">{cards}</div>
    </section>'''
 
@@ -817,7 +824,7 @@ def render_section(s):
     <div class="max-w-5xl mx-auto">
      <h3 class="text-2xl font-bold text-[#1a237e] mb-3">{s["h3"]}</h3>
      <p class="text-gray-600 text-sm mb-6">{s["lead"]}</p>
-     <div id="{sid}" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-2">{tiles}</div>
+     <div id="{sid}" class="grid grid-cols-5 gap-1 sm:gap-2">{tiles}</div>
      <p class="text-gray-500 text-xs mt-4 italic">{s["note"]}</p>
     </div>
    </section>'''
@@ -1055,14 +1062,13 @@ def render_page(p):
  <body>
   <div id="app" class="w-full bg-white">
    {header()}
-   <section class="bg-gradient-to-br from-[#1a237e] to-[#283593] text-white py-10 px-6 text-center">
+   <section class="bg-gradient-to-br from-[#1a237e] to-[#283593] text-white py-6 sm:py-10 px-6 text-center">
     {crumb_html(p)}
-    <p class="text-yellow-300 font-semibold text-sm uppercase tracking-widest mb-3">{p["hero_eyebrow"]}</p>
-    <h1 class="text-2xl sm:text-4xl font-extrabold mb-4 hero-title max-w-3xl mx-auto">{p["hero_h2"]}</h1>
-    <p class="text-blue-200 text-base sm:text-lg italic font-semibold mb-5 slogan-animate">{p["hero_slogan"]}</p>
-    <p class="text-white text-sm sm:text-base font-bold mb-6">{p["hero_sub"]}</p>
+    <p class="text-yellow-300 font-semibold text-sm uppercase tracking-widest mb-2 hidden sm:block">{p["hero_eyebrow"]}</p>
+    <h1 class="text-xl sm:text-4xl font-extrabold mb-3 hero-title max-w-3xl mx-auto">{p["hero_h2"]}</h1>
+    <p class="text-blue-200 text-sm sm:text-lg italic font-semibold mb-4 slogan-animate hidden sm:block">{p["hero_slogan"]}</p>
     <div class="max-w-2xl mx-auto">{contact_banner()}</div>
-    <p class="text-blue-200 text-sm font-bold">Fridge &bull; Display Chiller &bull; Chest Freezer &bull; Gas &bull; Compressor</p>
+    <p class="text-blue-200 text-xs sm:text-sm font-bold mt-3">Fridge &bull; Display Chiller &bull; Chest Freezer &bull; Gas &bull; Compressor</p>
    </section>
    {sections}
    {faq_html(p)}
