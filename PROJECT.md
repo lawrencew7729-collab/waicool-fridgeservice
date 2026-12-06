@@ -71,7 +71,14 @@ Never hand-edit the generated HTML — edit `build.py` and re-run it.
 
 | URL | File | Role |
 |---|---|---|
-| `/` | `index.html` | Home — "commercial fridge repair KL" |
+| `/` | `index.html` | Home — "commercial fridge repair KL" + 30-photo gallery |
+| `/fridge-repair-klang-valley/` | `fridge-repair-klang-valley/index.html` | Area hub — links out to all 6 districts |
+| `/fridge-repair-kepong/` | `fridge-repair-kepong/index.html` | District page |
+| `/fridge-repair-cheras/` | `fridge-repair-cheras/index.html` | District page |
+| `/fridge-repair-petaling-jaya/` | `fridge-repair-petaling-jaya/index.html` | District page |
+| `/fridge-repair-subang-jaya/` | `fridge-repair-subang-jaya/index.html` | District page |
+| `/fridge-repair-klang/` | `fridge-repair-klang/index.html` | District page |
+| `/fridge-repair-puchong/` | `fridge-repair-puchong/index.html` | District page |
 | `/commercial-fridge-repair/` | `commercial-fridge-repair/index.html` | Upright / 2-door / 4-door / undercounter |
 | `/display-chiller-repair/` | `display-chiller-repair/index.html` | Cake showcases, beverage chillers, deli counters |
 | `/chest-freezer-repair/` | `chest-freezer-repair/index.html` | Chest freezers, ice cream / gelato |
@@ -120,6 +127,51 @@ One domain + genuinely distinct service pages is the correct structure:
   freezing`, `fridge gas leak`, `compressor replacement`)
 - each page has unique body copy, its own symptom table, its own FAQ
 - all 5 are linked from every page footer and from the home page cards
+
+### District pages — how they must stay legitimate
+
+Six district pages plus a hub. URL pattern `/<service>-<district>/` so the
+district name is in the slug.
+
+**Each district page has its own written body copy, not a city-name swap.** The
+Kepong page talks about shophouse back-lane ventilation and grease-packed
+condensers in the industrial area; the Klang page talks about salt air, seafood
+freezers and lids icing up in coastal humidity; the PJ page splits newer
+inverter equipment (fault codes, boards) from older mechanical shoplot cabinets.
+That difference is deliberate — Google treats near-identical pages with swapped
+place names as doorway pages and discounts the whole set.
+
+**When adding a new district page, do not copy an existing one.** Write what is
+actually different about the refrigeration in that area. If there is nothing
+different to say, do not create the page.
+
+**What district pages can and cannot win:**
+
+| Query type | Who wins it |
+|---|---|
+| `fridge repair kepong` (explicit place name) | District pages — this is what they are for |
+| `fridge repair near me` | Google Business Profile + the searcher's GPS, **not** the website |
+
+A district page does not make the site rank for "near me". That query is
+resolved by proximity to a verified GBP listing. Web pages support the GBP; they
+cannot substitute for it.
+
+### Malay content
+
+Every page carries a Bahasa Malaysia paragraph directly under the English body
+copy (`.my` field in `build.py`), plus at least one BM question in each FAQ set.
+This targets `servis peti sejuk`, `peti sejuk tidak sejuk`, `tambah gas peti
+sejuk` style queries. The BM copy is written per page, not machine-swapped.
+
+### Job photo gallery
+
+30 real on-site photos in `assets/jobs/job-01..30.jpg`, cropped from the owner's
+contact sheet (5x6 grid, 1236x1482 source) and upscaled to 320x320. Alt text on
+each one describes what is visible in that specific photo — no generic
+"commercial fridge repair" repeated 30 times.
+
+Home page shows all 30 ("All About Your Fridge"); each district page shows the
+first 10 ("Recent Work").
 
 ### Pages are visible, not hidden
 
