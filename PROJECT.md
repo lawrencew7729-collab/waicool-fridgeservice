@@ -149,7 +149,9 @@ specific problem searches.
 | Verification | **DNS TXT at Vercel apex**, verified 2026-12-06 |
 | TXT value | `google-site-verification=t4L9AfZ6InmAkDqxBYOZQtJlvkUqmcOjAWOJf5Nkehw` |
 | DNS record uid | `rec_f13660c5a86d3db1a7cecbb3` |
-| Sitemap | `https://fridgeservice.repair/sitemap.xml` |
+| Sitemap | `https://fridgeservice.repair/sitemap.xml` — submitted 2026-12-06, 1 of 1 |
+| Home indexing | Requested 2026-12-06 (priority crawl queue) |
+| Index state at request | `Discovered - currently not indexed`, `Last crawl: N/A` |
 
 > **There is no HTML meta tag for this property and none is needed.** Domain
 > properties verify by DNS only. Do not go looking for a `google-site-verification`
@@ -179,13 +181,20 @@ curl -s "https://api.vercel.com/v4/domains/fridgeservice.repair/records?teamId=t
 
 ---
 
+## Expected indexing timeline
+
+`Discovered` (2026-12-06) → `Crawled - currently not indexed` (hours to ~3 days)
+→ `Indexed`. Nothing needs to be done during the wait; re-requesting does not
+move the page up the queue (GSC says so explicitly in the request dialog).
+
 ## TODO / not done
 
 | Item | Owner | Note |
 |---|---|---|
 | ~~Google Search Console property~~ | DONE 2026-12-06 | Domain property, verified via DNS TXT (see below) |
-| Submit sitemap in GSC | Lawrence | Sitemaps → `sitemap.xml` |
-| Request indexing for home + 5 service pages | Lawrence | URL inspection → Request indexing |
+| ~~Submit sitemap in GSC~~ | DONE 2026-12-06 | `https://fridgeservice.repair/sitemap.xml` — 1 of 1, status submitted |
+| ~~Request indexing (home)~~ | DONE 2026-12-06 | "Indexing requested" — priority crawl queue |
+| Request indexing for the 5 service pages | Lawrence | Optional; they are already discovered via the sitemap. Do a few per day max — Google rate-limits requests. |
 | Google Business Profile | Lawrence | Biggest ranking lever for local service search |
 | Confirm service area (is it only KL/Selangor, or also Negeri Sembilan?) | Lawrence / WAI | Currently stated as KL & Selangor |
 | Business address (if there is a workshop) | WAI | Needed for GBP anyway |
