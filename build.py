@@ -13,6 +13,7 @@ TEL_TEL = "tel:0182449286"
 WA = "https://wa.link/d617ui"
 EMAIL = "waicool.9286@gmail.com"
 DOMAIN = "https://fridgeservice.repair"
+FB = "https://www.facebook.com/waicoolrefigerationservice"
 AREA = "Klang Valley &mdash; Kuala Lumpur &amp; Selangor"
 AREA_TXT = "Kuala Lumpur & Selangor"
 NAVY = "#1a237e"
@@ -661,6 +662,7 @@ def build_schema(p):
             "url": DOMAIN + "/",
             "telephone": "+60182449286",
             "email": EMAIL,
+            "sameAs": [FB],
             "description": "Commercial refrigeration repair in Kuala Lumpur and Selangor — commercial fridges, display chillers, chest freezers, gas leak repair and compressor replacement.",
             "areaServed": [
                 {"@type": "City", "name": "Kuala Lumpur"},
@@ -774,6 +776,7 @@ def header():
        <span class="font-extrabold text-lg sm:text-2xl text-[#1a237e] header-phone-num">{TEL_DISPLAY}</span>
       </a>
       <p class="text-xs text-gray-500 mt-1 header-cta-label">Call / WhatsApp WAI</p>
+      <a href="{FB}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs text-[#1877F2] font-semibold mt-1 header-cta-label"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.77-3.91 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.45 2.91h-2.33V22c4.78-.76 8.44-4.92 8.44-9.94z"/></svg> Facebook</a>
      </div>
     </div>
    </header>'''
@@ -995,7 +998,9 @@ def footer():
     <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
      <a href="{TEL_TEL}" class="inline-block bg-yellow-400 text-[#1a237e] font-bold px-6 py-3 rounded-full hover:bg-yellow-300 transition"><span class="flex items-center gap-2"><i data-lucide="phone" style="width:18px;height:18px"></i> WAI: {TEL_DISPLAY}</span></a>
      <a href="{WA}" target="_blank" rel="noopener noreferrer" class="inline-block bg-green-500 text-white font-bold px-6 py-3 rounded-full hover:bg-green-400 transition"><span class="flex items-center gap-2"><i data-lucide="message-circle" style="width:18px;height:18px"></i> WhatsApp Us</span></a>
+     <a href="{FB}" target="_blank" rel="noopener noreferrer" class="inline-block bg-[#1877F2] text-white font-bold px-6 py-3 rounded-full hover:bg-[#3b8bf5] transition"><span class="flex items-center gap-2"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.77-3.91 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.45 2.91h-2.33V22c4.78-.76 8.44-4.92 8.44-9.94z"/></svg> Facebook</span></a>
     </div>
+    <p class="text-blue-200 text-xs mt-4"><a href="{FB}" target="_blank" rel="noopener noreferrer" class="underline">Wai Cool Refrigeration Service — 冰箱雪柜专业维修 on Facebook</a></p>
     <p class="text-blue-300 text-xs mt-5">{EMAIL}</p>
    </footer>'''
 
