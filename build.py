@@ -59,7 +59,7 @@ PAGES.append(dict(
         ("Do you repair commercial fridges on site?",
          "Yes. Most commercial fridge, display chiller and chest freezer faults are repaired on site at your premises. We bring the common parts — gas, thermostats, fan motors and contactors — so a large share of jobs are finished in one visit."),
         ("What areas do you cover?",
-         "We cover Kuala Lumpur and Selangor, including Cheras, Ampang, Puchong, Subang Jaya, Petaling Jaya, Shah Alam, Klang, Kajang, Seri Kembangan and Balakong. Message us on WhatsApp with your location and we will confirm."),
+         "We are based in Rawang and cover Klang Valley — Rawang, Sungai Buloh, Selayang, Kepong, Shah Alam, Cheras, Petaling Jaya, Subang Jaya, Klang and Puchong, plus the surrounding areas named on each district page. Message us on WhatsApp with your location and we will confirm."),
         ("How much does commercial fridge repair cost?",
          "It depends on the fault — a gas leak, a failed compressor and a broken thermostat are very different jobs. We inspect first and quote before any work starts, so you know the number before you agree to it."),
         ("Do you repair or replace the compressor?",
@@ -119,9 +119,13 @@ PAGES.append(dict(
              more_href="/fridge-repair-klang-valley/",
              more_text="See all Klang Valley coverage",
              areas=[
-                 ("fridge-repair-kepong", "Kepong", "Kepong Baru, Jinjang, Metro Prima, Menjalara, Sri Damansara, Kepong Industrial"),
-                 ("fridge-repair-cheras", "Cheras", "Taman Connaught, Tun Hussein Onn, Mahkota Cheras, Alam Damai, Sri Petaling"),
-                 ("fridge-repair-petaling-jaya", "Petaling Jaya", "SS2, Damansara Utama, Kota Damansara, Section 13 &amp; 14, Kelana Jaya"),
+                 ("fridge-repair-rawang", "Rawang", "Our base — Bandar Tasik Puteri, Country Homes, Kundang, Bukit Beruntung"),
+                 ("fridge-repair-sungai-buloh", "Sungai Buloh", "Pekan Sungai Buloh, Bandar Baru, Bukit Rahman Putra, Kwasa Damansara"),
+                 ("fridge-repair-selayang", "Selayang", "Pasar Borong Selayang, Selayang Baru, Batu Caves, Gombak"),
+                 ("fridge-repair-kepong", "Kepong", "Kepong Baru, Jinjang, Metro Prima, Menjalara, Kepong Industrial"),
+                 ("fridge-repair-shah-alam", "Shah Alam", "Seksyen 7, 13, 15, 22, 25, 26, Kota Kemuning, Setia Alam"),
+                 ("fridge-repair-cheras", "Cheras", "Taman Connaught, Tun Hussein Onn, Mahkota Cheras, Sri Petaling"),
+                 ("fridge-repair-petaling-jaya", "Petaling Jaya", "SS2, Damansara Utama, Kota Damansara, Section 13 &amp; 14"),
                  ("fridge-repair-subang-jaya", "Subang Jaya", "SS15, USJ, Taipan, Bandar Sunway, Putra Heights"),
                  ("fridge-repair-klang", "Klang", "Bukit Tinggi, Bandar Botanic, Setia Alam, Meru, Port Klang"),
                  ("fridge-repair-puchong", "Puchong", "Puchong Jaya, Puchong Utama, Kinrara, Bukit Puchong"),
@@ -129,7 +133,7 @@ PAGES.append(dict(
         dict(kind="links", id="more-areas",
              h3="Also Covered",
              lead="Smaller areas inside the districts above — and if you are on the edge of the valley, just ask.",
-             areas=["Ampang","Setapak","Wangsa Maju","Batu Caves","Selayang","Sungai Buloh","Shah Alam","Petaling Jaya Selatan","Seri Kembangan","Balakong","Kajang","Serdang","Bukit Jalil","Sri Petaling","Damansara","Rawang"]),
+             areas=["Ampang","Setapak","Wangsa Maju","Batu Caves","Gombak","Kundang","Bukit Beruntung","Batang Kali","Seri Kembangan","Balakong","Kajang","Serdang","Bukit Jalil","Sri Petaling","Damansara","Kota Kemuning"]),
     ],
 ))
 
@@ -447,6 +451,86 @@ JOBS = [
 # name into identical paragraphs — Google treats that as a doorway page.
 AREAS = [
     dict(
+        slug="fridge-repair-rawang", name="Rawang",
+        subs=["Bandar Tasik Puteri", "Country Homes", "Anggun City", "Kundang", "Bukit Beruntung", "Batang Kali", "Taman Bersatu", "Pekan Rawang"],
+        intro=[
+            "Rawang is our home base, so this is the area we can reach fastest and know best. The shoplots around Pekan Rawang and the newer commercial rows in Bandar Tasik Puteri, Country Homes and Anggun City are typical of the town: a mix of kopitiam, bakery, mini market, workshop canteen and small factory kitchens, each running one or two commercial cabinets.",
+            "What we see most in Rawang is equipment that was bought used and never serviced. A second-hand display chiller arrives with a hard gasket and a condenser nobody has cleaned, works for a season, and then stops holding temperature right when the shop is busiest. Because we are based here, we can come back and check it properly instead of fixing it once and disappearing.",
+            "We also cover the northern stretch — Kundang, Bukit Beruntung, Batang Kali and the industrial units along the Rawang bypass — where a compressor that fails on a Friday can cost a whole weekend of stock.",
+        ],
+        bm="Kami berpangkalan di Rawang. Servis pembaikan peti sejuk komersial, chiller pamer dan chest freezer untuk kedai di Rawang, Bandar Tasik Puteri, Country Homes, Kundang dan Bukit Beruntung. Datang ke premis, periksa dahulu, sebut harga sebelum kerja.",
+        faq=[
+            ("Are you based in Rawang?",
+             "Yes, Rawang is our base. That means shorter travel time and we can come back to check a repair rather than doing a one-off visit and disappearing."),
+            ("Do you cover Bandar Tasik Puteri and Country Homes?",
+             "Yes — Rawang town, Bandar Tasik Puteri, Country Homes, Anggun City, Taman Bersatu, and north to Kundang, Bukit Beruntung and Batang Kali."),
+            ("My shop bought a used display chiller and it stopped cooling after a few months. Can it be saved?",
+             "Usually yes. Used cabinets typically need a gasket, a condenser clean and a correct refrigerant charge. We look for the leak first rather than just topping up gas, because a used unit that lost gas will lose it again."),
+            ("Ada servis di Rawang untuk peti sejuk kedai?",
+             "Ada, dan kami berpangkalan di Rawang. Hubungi WhatsApp dengan gambar unit dan lokasi untuk pengesahan."),
+        ],
+    ),
+    dict(
+        slug="fridge-repair-sungai-buloh", name="Sungai Buloh",
+        subs=["Pekan Sungai Buloh", "Kwasa Damansara", "Bukit Rahman Putra", "Bandar Baru Sungai Buloh", "Kampung Baru Sungai Buloh", "Subang Bestari", "Kota Damansara (north)"],
+        intro=[
+            "Sungai Buloh is a long, spread-out town, and the refrigeration follows the split. Along the old Pekan Sungai Buloh shophouses you find older grocery shops, coffee shops and provision stores running cabinets that have been in service for a decade or more. Towards Bandar Baru Sungai Buloh, Subang Bestari and the Kwasa Damansara side, the premises are newer and the equipment is more likely to be an inverter unit with a control board than a simple mechanical fridge.",
+            "That means two different kinds of call. An older provision shop on the old side is usually a refrigerant leak, a worn door gasket or a condenser packed with dust from the main road. A newer unit on the Kwasa side is more often an electrical fault — a sensor, a board, a fan motor.",
+            "We repair both on site, and because Sungai Buloh sits between Rawang and Petaling Jaya, it is a short run for us either way.",
+        ],
+        bm="Servis pembaikan peti sejuk komersial di Sungai Buloh, Bandar Baru Sungai Buloh, Bukit Rahman Putra dan Subang Bestari. Kami baiki peti sejuk kedai runcit, chiller minuman dan chest freezer. Pemeriksaan dan sebut harga di premis anda.",
+        faq=[
+            ("Do you cover the old Pekan Sungai Buloh shophouses?",
+             "Yes — Pekan Sungai Buloh, Kampung Baru Sungai Buloh, Bandar Baru Sungai Buloh and Bukit Rahman Putra are all covered."),
+            ("My provision shop fridge in Sungai Buloh has been repaired twice and still goes warm. Why?",
+             "Usually because the leak was never located and only the gas was topped up. A sealed circuit does not consume refrigerant — if it drops again, gas is escaping and has to be found."),
+            ("Do you handle the newer inverter chillers around Kwasa Damansara?",
+             "Yes. Newer units fail on sensors, boards and fan motors more often than on gas, so we read the fault code and test the circuit rather than assuming it needs a top-up."),
+            ("Boleh datang ke Sungai Buloh hari yang sama?",
+             "Hantar mesej WhatsApp dengan lokasi dan jenis kerosakan. Kami akan maklumkan slot terawal yang ada."),
+        ],
+    ),
+    dict(
+        slug="fridge-repair-selayang", name="Selayang",
+        subs=["Pasar Borong Selayang", "Selayang Baru", "Selayang Jaya", "Batu Caves", "Taman Selayang", "Gombak", "Rawang (south)"],
+        intro=[
+            "Selayang is a wholesale town, and that changes what a freezer has to survive. Around Pasar Borong Selayang the traders handle frozen seafood, meat and produce at volume — chest freezers and cold rooms run loaded and opened constantly, often in premises with poor ventilation and a floor that stays wet.",
+            "The failures we see here are volume failures. A freezer that is fine in a cafe fails in a wholesale store because it never gets a chance to cycle off, its condenser is blocked with debris, and eventually the compressor gives up. When a cold room or a bank of chest freezers goes down in Selayang, the loss is measured in thousands of ringgit of stock, not in one cabinet.",
+            "We treat those calls as urgent for exactly that reason, and we pressure-test before charging — because a wholesale unit that is low on gas is leaking, and a second failure the following week costs far more than finding it properly the first time.",
+        ],
+        bm="Pembaikan peti sejuk komersial dan freezer untuk peniaga borong di Selayang, termasuk kawasan Pasar Borong Selayang, Selayang Baru dan Selayang Jaya. Kami baiki freezer yang tidak beku, chiller yang tidak sejuk dan kebocoran gas. Sebut harga sebelum kerja.",
+        faq=[
+            ("Do you service the freezer units used by traders at Pasar Borong Selayang?",
+             "Yes. Wholesale freezers run harder than most — loaded, opened constantly, often in wet premises — so we prioritise the condenser and compressor condition rather than only checking the gas."),
+            ("One of my chest freezers in Selayang is only 'a bit cold'. Is that urgent?",
+             "Yes. A freezer holding -5°C instead of -18°C is already failing, and the stock inside is degrading before it looks spoiled to you. It is cheaper to fix now than after a full stock loss."),
+            ("Do you cover Batu Caves and Gombak as well?",
+             "Yes — Selayang, Selayang Baru, Selayang Jaya, Taman Selayang, Batu Caves, Gombak and south Rawang."),
+            ("Freezer saya di Selayang tidak cukup sejuk. Boleh periksa hari ini?",
+             "Hantar WhatsApp dengan gambar unit dan lokasi. Kami utamakan kes borong kerana risiko kerugian stok yang besar."),
+        ],
+    ),
+    dict(
+        slug="fridge-repair-shah-alam", name="Shah Alam",
+        subs=["Seksyen 7", "Seksyen 13", "Seksyen 15", "Seksyen 22", "Seksyen 25", "Seksyen 26", "Kota Kemuning", "Setia Alam", "Bukit Jelutong"],
+        intro=[
+            "Shah Alam is where most of our Malay customers are, and the equipment there is different in character. Factory canteens in the industrial sections run large upright chillers that must stay cold through three shift changes. Kenduri and catering kitchens run banks of chest freezers holding raw material for events booked weeks ahead. Warung and nasi kandar shops run beverage glass-door chillers that have to look clean and work hard at the same time.",
+            "Catering is the one we worry about most. A caterer holding frozen chicken and beef for a 500-pax event cannot absorb a freezer failure overnight, and by the time the temperature is visibly wrong the stock is already compromised. We would rather be called when the freezer is 'a bit cold' than after the event.",
+            "We cover the whole of Shah Alam, from Seksyen 7 and Seksyen 13 through the industrial sections to Kota Kemuning, Bukit Jelutong and Setia Alam, and we are happy to work in Bahasa Malaysia.",
+        ],
+        bm="Kami menyediakan perkhidmatan pembaikan peti sejuk komersial di seluruh Shah Alam — Seksyen 7, 13, 15, 22, 25, 26, Kota Kemuning, Bukit Jelutong dan Setia Alam. Kami membaiki peti sejuk kafeteria kilang, chiller minuman warung, dan chest freezer untuk katering kenduri. Boleh berurusan dalam Bahasa Malaysia.",
+        faq=[
+            ("Do you speak Bahasa Malaysia?",
+             "Yes. Kami boleh berurusan dalam Bahasa Malaysia sepenuhnya — daripada panggilan pertama sehingga sebut harga dan kerja siap."),
+            ("Can you repair the freezers used by kenduri caterers in Shah Alam?",
+             "Yes, and we treat catering freezers as urgent. A unit that is only partly cold is already a risk to stock booked for an event, so we would rather come early than after the loss."),
+            ("Do you service factory canteen chillers in the Shah Alam industrial sections?",
+             "Yes — Seksyen 15, 22, 25 and 26 industrial area canteens, including the large upright chillers that run through shift changes without stopping."),
+            ("Berapa kos untuk baiki peti sejuk di Shah Alam?",
+             "Kos bergantung pada kerosakan — kebocoran gas, pemampat atau papan kawalan adalah kerja yang berbeza. Kami periksa dahulu dan beri sebut harga sebelum kerja bermula."),
+        ],
+    ),
+    dict(
         slug="fridge-repair-kepong", name="Kepong",
         subs=["Kepong Baru", "Jinjang", "Metro Prima", "Bandar Menjalara", "Sri Damansara", "Desa ParkCity", "Kepong Industrial Area"],
         intro=[
@@ -586,11 +670,11 @@ for a in AREAS:
             dict(kind="links_sub", id="covered", h3=f"Areas We Cover In {a['name']}", subs=a["subs"]),
             dict(kind="cards_small", id="what", h3="What We Repair Here",
                  cards=[
-                     ("/commercial-fridge-repair/", "refrigerator", "Commercial Fridge Repair", "Upright, two-door, four-door and undercounter kitchen chillers."),
-                     ("/display-chiller-repair/", "store", "Display Chiller Repair", "Cake showcases, beverage glass-door chillers, deli counters."),
-                     ("/chest-freezer-repair/", "package", "Chest Freezer Repair", "Chest freezers and ice cream cabinets."),
-                     ("/fridge-gas-leak-repair/", "wind", "Gas Leak &amp; Top-Up", "Leak detection and correct refrigerant recharge."),
-                     ("/compressor-repair/", "settings", "Compressor Repair", "Testing, replacement, thermostat and control faults."),
+                     ("/commercial-fridge-repair/", "refrigerator", "Commercial Fridge Repair", "Two-door, four-door and undercounter kitchen fridges.", "job-21.jpg"),
+                     ("/display-chiller-repair/", "store", "Display Chiller Repair", "Cake showcases, beverage glass-door chillers.", "job-04.jpg"),
+                     ("/chest-freezer-repair/", "package", "Chest Freezer Repair", "Chest freezers and ice cream cabinets.", "job-24.jpg"),
+                     ("/fridge-gas-leak-repair/", "wind", "Gas Leak &amp; Top-Up", "Leak detection and correct recharge.", "job-06.jpg"),
+                     ("/compressor-repair/", "settings", "Compressor Repair", "Testing, replacement, control faults.", "job-15.jpg"),
                  ]),
             dict(kind="cta_mid", id="cta"),
             dict(kind="imgs_strip", id="jobs", h3=f"Recent Work",
@@ -623,13 +707,17 @@ PAGES.append(dict(
     sections=[
         dict(kind="intro", id="page-intro",
              paras=[
-                "Commercial refrigeration is a Klang Valley problem more than anywhere else in Malaysia: dense shoplots, cafes and kitchens running equipment hard, in heat and humidity, on cabinets that are often a decade old. We repair fridges, display chillers and freezers on site across the valley.",
+                "Commercial refrigeration is a Klang Valley problem more than anywhere else in Malaysia: dense shoplots, cafes and kitchens running equipment hard, in heat and humidity, on cabinets that are often a decade old. We repair fridges, display chillers and freezers on site across the valley — from our base in Rawang down through Sungai Buloh, Selayang and Kepong, west to Shah Alam and Klang, and south through Petaling Jaya, Subang Jaya, Puchong and Cheras.",
                 "Choose your district below. Each page explains what we actually find in that area — because a chest freezer in Port Klang and a cake showcase in SS2 fail for completely different reasons.",
              ],
              my="Khidmat pembaikan peti sejuk komersial di seluruh Lembah Klang. Juruteknik datang ke premis anda, memeriksa kerosakan, dan memberi sebut harga sebelum kerja dimulakan."),
         dict(kind="area_grid", id="districts", h3="Choose Your Area",
              areas=[
+                 ("fridge-repair-rawang", "Rawang", "Our base — Bandar Tasik Puteri, Country Homes, Kundang, Bukit Beruntung"),
+                 ("fridge-repair-sungai-buloh", "Sungai Buloh", "Pekan Sungai Buloh, Bandar Baru, Bukit Rahman Putra, Kwasa Damansara"),
+                 ("fridge-repair-selayang", "Selayang", "Pasar Borong Selayang, Selayang Baru, Selayang Jaya, Batu Caves, Gombak"),
                  ("fridge-repair-kepong", "Kepong", "Kepong Baru, Jinjang, Metro Prima, Menjalara, Sri Damansara"),
+                 ("fridge-repair-shah-alam", "Shah Alam", "Seksyen 7, 13, 15, 22, 25, 26, Kota Kemuning, Bukit Jelutong"),
                  ("fridge-repair-cheras", "Cheras", "Taman Connaught, Tun Hussein Onn, Mahkota Cheras, Sri Petaling"),
                  ("fridge-repair-petaling-jaya", "Petaling Jaya", "SS2, Damansara Utama, Kota Damansara, Section 13, Kelana Jaya"),
                  ("fridge-repair-subang-jaya", "Subang Jaya", "SS15, USJ, Bandar Sunway, Putra Heights"),
@@ -920,11 +1008,12 @@ def render_section(s):
 
     if k == "cards_small":
         cards = "".join(
-            f'<a href="{h}" class="block rounded-lg bg-white p-4 border border-gray-200 hover:border-[#1a237e] hover:shadow transition">'
-            f'<div class="flex items-center gap-2 mb-1"><i data-lucide="{ic}" style="width:18px;height:18px;color:#1a237e"></i>'
-            f'<p class="font-bold text-[#1a237e] text-sm">{t}</p></div>'
-            f'<p class="text-gray-600 text-xs leading-relaxed">{b}</p></a>'
-            for h, ic, t, b in s["cards"])
+            f'<a href="{h}" class="block rounded-lg bg-white border border-gray-200 hover:border-[#1a237e] hover:shadow transition overflow-hidden">'
+            f'<img src="/assets/jobs/{ph}" alt="{t} - WAI COOL job photo" width="320" height="320" loading="lazy" class="w-full h-24 object-cover">'
+            f'<div class="p-3"><div class="flex items-center gap-2 mb-1"><i data-lucide="{ic}" style="width:16px;height:16px;color:#1a237e"></i>'
+            f'<p class="font-bold text-[#1a237e] text-xs sm:text-sm">{t}</p></div>'
+            f'<p class="text-gray-600 text-xs leading-relaxed">{b}</p></div></a>'
+            for h, ic, t, b, ph in s["cards"])
         return f'''<section class="max-w-4xl mx-auto px-6 py-10">
     <h3 class="text-2xl font-bold text-[#1a237e] mb-5">{s["h3"]}</h3>
     <div id="{sid}" class="grid grid-cols-1 sm:grid-cols-2 gap-3">{cards}</div>
