@@ -15,8 +15,9 @@ Project archive. Last updated: 2026-12-06
 | Phone | 018-244 9286 (WAI) |
 | WhatsApp | https://wa.link/d617ui → wa.me/60182449286 (prefilled: "Hi, my fridge problem as below") |
 | Email | waicool.9286@gmail.com |
+| Facebook | https://www.facebook.com/waicoolrefigerationservice — "Wai Cool Refrigeration Service - 冰箱雪柜专业维修", **location shown on FB: Rawang** |
 | Service area | Kuala Lumpur & Selangor |
-| Business address | **NOT SUPPLIED** — deliberately omitted from the site and from schema |
+| Business address | **NOT SUPPLIED** — deliberately omitted from the site and from schema. The FB page lists the location as **Rawang**, which matches the PALAIS BUILDERS address (Bandar Tasik Puteri, Rawang). **Not confirmed** — do not write an address until the owner says which one applies. |
 | Years in business | **NOT SUPPLIED** — no figure stated anywhere |
 
 ### Contact block
