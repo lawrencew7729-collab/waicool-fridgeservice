@@ -164,6 +164,26 @@ copy (`.my` field in `build.py`), plus at least one BM question in each FAQ set.
 This targets `servis peti sejuk`, `peti sejuk tidak sejuk`, `tambah gas peti
 sejuk` style queries. The BM copy is written per page, not machine-swapped.
 
+### Layout rule: photos before text (owner-specified 2026-12-06)
+
+The owner's instruction, and it governs every future edit:
+
+- **Photos first, text after.** The client base is older shop owners who will not
+  read a paragraph to find out what we do. Every service must be recognisable
+  from a picture.
+- **Service tiles carry their own photo.** The "What We Repair" cards each open
+  with a real job photo (fridge / display chiller / chest freezer / gas / compressor),
+  then the label, then one short line. Do not add multi-sentence descriptions back.
+- **The equipment banner sits inside "What We Repair"**, above the tiles — the wide
+  shot of every cabinet type tells the whole story in one image.
+- **The long intro paragraphs sit BELOW the photo grid**, never above it.
+- **The photo grid is 5 across on every screen size**, phone included. It
+  deliberately mirrors the owner's original 5x6 contact sheet: the customer
+  scrolls once and sees thirty jobs. Do not "improve" this to 2 columns on
+  mobile — a 2-column grid was explicitly rejected as too much scrolling.
+- Hero keeps only the H1 and the yellow phone banner on a phone; the eyebrow,
+  slogan and sub-line are `hidden sm:block`.
+
 ### Job photo gallery
 
 30 real on-site photos in `assets/jobs/job-01..30.jpg`, cropped from the owner's
