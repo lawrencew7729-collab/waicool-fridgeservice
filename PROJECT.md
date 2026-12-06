@@ -140,6 +140,32 @@ specific problem searches.
 | `llms.txt` | present, lists all 6 pages with descriptions |
 | Sentry/analytics | none |
 
+### Google Search Console
+
+| Item | Status |
+|---|---|
+| Property | `fridgeservice.repair` — **Domain** property (covers apex + www + all subdomains) |
+| Google account | lawrencew7729@gmail.com (same account as roofleakingkl.com) |
+| Verification | **DNS TXT at Vercel apex**, verified 2026-12-06 |
+| TXT value | `google-site-verification=t4L9AfZ6InmAkDqxBYOZQtJlvkUqmcOjAWOJf5Nkehw` |
+| DNS record uid | `rec_f13660c5a86d3db1a7cecbb3` |
+| Sitemap | `https://fridgeservice.repair/sitemap.xml` |
+
+> **There is no HTML meta tag for this property and none is needed.** Domain
+> properties verify by DNS only. Do not go looking for a `google-site-verification`
+> meta tag in the HTML — if someone adds one it is redundant, not required.
+>
+> **Do not delete the TXT record** from Vercel DNS. Removing it drops ownership
+> after Google's periodic re-check.
+
+To inspect or re-add the record:
+
+```bash
+TOKEN=$(python -c "import json;print(json.load(open(r'%APPDATA%\xdg.data\com.vercel.cli\auth.json'))['token'])")
+curl -s "https://api.vercel.com/v4/domains/fridgeservice.repair/records?teamId=team_zYcaTVVBfNNI7QeVpwABxkan" \
+  -H "Authorization: Bearer $TOKEN"
+```
+
 ### Facts deliberately NOT published (do not add without owner confirmation)
 
 | Field | Why omitted |
@@ -157,7 +183,9 @@ specific problem searches.
 
 | Item | Owner | Note |
 |---|---|---|
-| Google Search Console property + verification meta tag | Lawrence | Placeholder comment sits in `build.py` render_page head |
+| ~~Google Search Console property~~ | DONE 2026-12-06 | Domain property, verified via DNS TXT (see below) |
+| Submit sitemap in GSC | Lawrence | Sitemaps → `sitemap.xml` |
+| Request indexing for home + 5 service pages | Lawrence | URL inspection → Request indexing |
 | Google Business Profile | Lawrence | Biggest ranking lever for local service search |
 | Confirm service area (is it only KL/Selangor, or also Negeri Sembilan?) | Lawrence / WAI | Currently stated as KL & Selangor |
 | Business address (if there is a workshop) | WAI | Needed for GBP anyway |
