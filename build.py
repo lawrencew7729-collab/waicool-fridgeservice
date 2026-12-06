@@ -485,8 +485,10 @@ HEAD_CSS = """
     .slogan-animate { animation: slogan-fade 2s ease-in-out infinite; }
     .cta-label { font-size: 13px; font-weight: 700; letter-spacing: 0.5px; }
     @media (max-width: 600px) {
-      .header-inner { flex-wrap: nowrap !important; gap: 4px !important; }
-      .header-logo { width: 84px !important; height: 84px !important; }
+      .header-inner { flex-wrap: nowrap !important; gap: 6px !important; }
+      .header-logo { width: 64px !important; height: 64px !important; }
+      .header-phone-num { font-size: 15px !important; }
+      .header-wrap { padding-left: 12px !important; padding-right: 12px !important; }
       .header-company { font-size: 14px !important; line-height: 1.1 !important; }
       .header-address { font-size: 10px !important; margin-top: 1px !important; }
       .banner-phone { font-size: 26px !important; }
@@ -500,7 +502,7 @@ HEAD_CSS = """
 
 
 def header():
-    return f'''<header class="bg-white text-gray-800 py-4 px-6 shadow-sm border-b border-gray-200">
+    return f'''<header class="bg-white text-gray-800 py-4 px-6 shadow-sm border-b border-gray-200 header-wrap">
     <div class="max-w-4xl mx-auto flex items-center justify-between header-inner">
      <a href="/" class="flex items-center gap-4">
       <img src="/assets/logo.png" alt="WAI COOL Refrigeration Service - commercial fridge repair KL" class="w-28 h-28 sm:w-36 sm:h-36 object-contain header-logo">
@@ -514,7 +516,7 @@ def header():
      <div class="header-phone-wrapper text-right">
       <a href="{TEL_TEL}" class="flex items-center gap-2 justify-end">
        <i data-lucide="phone" style="width:18px;height:18px;color:#1a237e"></i>
-       <span class="font-extrabold text-lg sm:text-2xl text-[#1a237e]">{TEL_DISPLAY}</span>
+       <span class="font-extrabold text-lg sm:text-2xl text-[#1a237e] header-phone-num">{TEL_DISPLAY}</span>
       </a>
       <p class="text-xs text-gray-500 mt-1">Call / WhatsApp WAI</p>
      </div>
