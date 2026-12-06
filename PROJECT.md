@@ -17,7 +17,8 @@ Project archive. Last updated: 2026-12-06
 | Email | waicool.9286@gmail.com |
 | Facebook | https://www.facebook.com/waicoolrefigerationservice — "Wai Cool Refrigeration Service - 冰箱雪柜专业维修", **location shown on FB: Rawang** |
 | Service area | Kuala Lumpur & Selangor |
-| Business address | **NOT SUPPLIED** — deliberately omitted from the site and from schema. The FB page lists the location as **Rawang**, which matches the PALAIS BUILDERS address (Bandar Tasik Puteri, Rawang). **Not confirmed** — do not write an address until the owner says which one applies. |
+| Business address | **NOT SUPPLIED, and the owner has confirmed WAI COOL is NOT at the PALAIS BUILDERS address** (2026-12-06). The owner lives in Rawang, so Rawang is the base — but the street address is still not published. Do not reuse PALAIS's Rawang address. |
+| Base location | **Rawang** (owner-confirmed 2026-12-06). Stated on the site only as "our home base / based in Rawang" — no street address, no `PostalAddress` in schema. |
 | Years in business | **NOT SUPPLIED** — no figure stated anywhere |
 
 ### Contact block
@@ -73,7 +74,11 @@ Never hand-edit the generated HTML — edit `build.py` and re-run it.
 | URL | File | Role |
 |---|---|---|
 | `/` | `index.html` | Home — "commercial fridge repair KL" + 30-photo gallery |
-| `/fridge-repair-klang-valley/` | `fridge-repair-klang-valley/index.html` | Area hub — links out to all 6 districts |
+| `/fridge-repair-klang-valley/` | `fridge-repair-klang-valley/index.html` | Area hub — links out to all 10 districts |
+| `/fridge-repair-rawang/` | `fridge-repair-rawang/index.html` | District page — **base town** |
+| `/fridge-repair-sungai-buloh/` | `fridge-repair-sungai-buloh/index.html` | District page |
+| `/fridge-repair-selayang/` | `fridge-repair-selayang/index.html` | District page — wholesale market focus |
+| `/fridge-repair-shah-alam/` | `fridge-repair-shah-alam/index.html` | District page — Malay customer base, BM-first FAQ |
 | `/fridge-repair-kepong/` | `fridge-repair-kepong/index.html` | District page |
 | `/fridge-repair-cheras/` | `fridge-repair-cheras/index.html` | District page |
 | `/fridge-repair-petaling-jaya/` | `fridge-repair-petaling-jaya/index.html` | District page |
@@ -131,8 +136,28 @@ One domain + genuinely distinct service pages is the correct structure:
 
 ### District pages — how they must stay legitimate
 
-Six district pages plus a hub. URL pattern `/<service>-<district>/` so the
+Ten district pages plus a hub. URL pattern `/<service>-<district>/` so the
 district name is in the slug.
+
+Priority order (owner-specified 2026-12-06): **Rawang is the base and the most
+important catchment**, then the northern ring — Sungai Buloh, Selayang, Kepong —
+then Shah Alam (owner explicitly wants the Malay customer base here), then
+Cheras / PJ / Subang / Klang / Puchong.
+
+Each page is written against what actually breaks in that area:
+
+| District | What the page is built around |
+|---|---|
+| Rawang | Base town; used cabinets bought second-hand and never serviced |
+| Sungai Buloh | Old pekan shophouses (leaks, dust) vs newer Kwasa-side inverter units (boards, sensors) |
+| Selayang | Wholesale volume — `Pasar Borong Selayang` traders, freezer banks, cold rooms, stock-loss urgency |
+| Shah Alam | Factory canteens, kenduri catering freezers, warung beverage chillers; BM-first FAQ |
+| Kepong | Shophouse back-lane ventilation, grease-packed industrial condensers |
+| Cheras | Second-hand display chillers, bakery showcase fogging |
+| Petaling Jaya | Newer inverter equipment (fault codes) vs older mechanical shoplots |
+| Subang Jaya | Cafe / bubble tea glass-door chillers, airflow and presentation |
+| Klang | Coastal salt air, seafood freezers, lids icing up |
+| Puchong | Ageing 6–10 year equipment failing at once |
 
 **Each district page has its own written body copy, not a city-name swap.** The
 Kepong page talks about shophouse back-lane ventilation and grease-packed
