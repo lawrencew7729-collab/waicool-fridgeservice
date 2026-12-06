@@ -13,7 +13,7 @@ TEL_TEL = "tel:0182449286"
 WA = "https://wa.link/d617ui"
 EMAIL = "waicool.9286@gmail.com"
 DOMAIN = "https://fridgeservice.repair"
-AREA = "Kuala Lumpur &amp; Selangor"
+AREA = "Klang Valley &mdash; Kuala Lumpur &amp; Selangor"
 AREA_TXT = "Kuala Lumpur & Selangor"
 NAVY = "#1a237e"
 NAVY2 = "#283593"
@@ -46,7 +46,7 @@ PAGES = []
 PAGES.append(dict(
     slug="", out="index.html",
     title="Commercial Fridge Repair KL & Selangor | Chiller &amp; Freezer Service | WAI COOL",
-    desc="WAI COOL REFRIGERATION SERVICE - commercial fridge, display chiller and chest freezer repair in Kuala Lumpur and Selangor. Gas leak repair, compressor replacement, on-site service. Call 018-244 9286 (WAI).",
+    desc="WAI COOL REFRIGERATION SERVICE - commercial fridge, display chiller and chest freezer repair across Klang Valley (Kuala Lumpur &amp; Selangor) - Kepong, Cheras, Petaling Jaya, Subang Jaya, Klang and Puchong. Gas leak repair, compressor replacement, on-site. Call 018-244 9286 (WAI).",
     og_title="Commercial Fridge &amp; Chiller Repair KL &amp; Selangor | WAI COOL",
     h1=None,
     hero_eyebrow="Commercial Refrigeration Specialist",
@@ -99,6 +99,10 @@ PAGES.append(dict(
                 ("/compressor-repair/", "settings", "Compressor &amp; Control Repair",
                  "Compressor testing and replacement, thermostat, defrost timer, control board and fan motor faults."),
              ]),
+        dict(kind="gallery", id="gallery",
+             h3="All About Your Fridge — Real Jobs, Real Repairs",
+             lead="These are our own on-site photos, not stock images. Compressor swaps, gas leaks, control boards, display chillers, chest freezers — the actual work, in shops and kitchens around Klang Valley.",
+             note="Photos taken on the job. Customer premises are not named."),
         dict(kind="equipment", id="equipment",
              h3="Equipment We Service",
              lead="If it is commercial refrigeration and it plugs into a wall, it is probably on this list."),
@@ -111,10 +115,22 @@ PAGES.append(dict(
                 ("Repair first, replace only when honest", "If a compressor is genuinely gone we will tell you. If it will hold, we repair it."),
                 ("Written warranty", "The warranty period is stated on your invoice, not promised verbally."),
              ]),
-        dict(kind="links", id="areas",
-             h3="Service Areas",
-             lead="Commercial fridge repair across Kuala Lumpur and Selangor.",
-             areas=["Cheras","Ampang","Puchong","Subang Jaya","Petaling Jaya","Shah Alam","Klang","Kajang","Seri Kembangan","Balakong","Sri Petaling","Bukit Jalil","Damansara","Kepong","Setapak","Rawang"]),
+        dict(kind="area_grid", id="areas",
+             h3="Service Areas — Klang Valley",
+             more_href="/fridge-repair-klang-valley/",
+             more_text="See all Klang Valley coverage",
+             areas=[
+                 ("fridge-repair-kepong", "Kepong", "Kepong Baru, Jinjang, Metro Prima, Menjalara, Sri Damansara, Kepong Industrial"),
+                 ("fridge-repair-cheras", "Cheras", "Taman Connaught, Tun Hussein Onn, Mahkota Cheras, Alam Damai, Sri Petaling"),
+                 ("fridge-repair-petaling-jaya", "Petaling Jaya", "SS2, Damansara Utama, Kota Damansara, Section 13 &amp; 14, Kelana Jaya"),
+                 ("fridge-repair-subang-jaya", "Subang Jaya", "SS15, USJ, Taipan, Bandar Sunway, Putra Heights"),
+                 ("fridge-repair-klang", "Klang", "Bukit Tinggi, Bandar Botanic, Setia Alam, Meru, Port Klang"),
+                 ("fridge-repair-puchong", "Puchong", "Puchong Jaya, Puchong Utama, Kinrara, Bukit Puchong"),
+             ]),
+        dict(kind="links", id="more-areas",
+             h3="Also Covered",
+             lead="Smaller areas inside the districts above — and if you are on the edge of the valley, just ask.",
+             areas=["Ampang","Setapak","Wangsa Maju","Batu Caves","Selayang","Sungai Buloh","Shah Alam","Petaling Jaya Selatan","Seri Kembangan","Balakong","Kajang","Serdang","Bukit Jalil","Sri Petaling","Damansara","Rawang"]),
     ],
 ))
 
@@ -389,6 +405,243 @@ PAGES.append(dict(
     ],
 ))
 
+
+# ---------------------------------------------------------------- job gallery
+# 30 real on-site photos, cropped from the owner's contact sheet (assets/jobs/).
+# Alt text describes what is actually visible — no invented claims.
+JOBS = [
+    ("job-01.jpg", "Glass door beverage chiller repair at a shop - compressor and piping being serviced"),
+    ("job-02.jpg", "Commercial fridge compressor and condenser fan being replaced on site"),
+    ("job-03.jpg", "Outdoor condensing unit repair for a commercial refrigerator"),
+    ("job-04.jpg", "Three door glass display chiller being repaired at a restaurant"),
+    ("job-05.jpg", "Undercounter chiller compressor serviced with refrigerant charging equipment"),
+    ("job-06.jpg", "Counter chiller compressor and gas charging on a kitchen worktop"),
+    ("job-07.jpg", "Commercial fridge condensing unit and fan motor replacement"),
+    ("job-08.jpg", "Back of a commercial refrigerator with copper pipework being re-brazed"),
+    ("job-09.jpg", "Empty stainless steel commercial fridge cabinet after evaporator repair"),
+    ("job-10.jpg", "Control box rewiring on a commercial refrigerator"),
+    ("job-11.jpg", "Refrigerator control board and PCB replacement"),
+    ("job-12.jpg", "Glass door commercial fridge with the door seal being checked"),
+    ("job-13.jpg", "Base of an upright commercial fridge - compressor and drain line access"),
+    ("job-14.jpg", "Two replacement compressors and tools laid out before fitting"),
+    ("job-15.jpg", "Twin compressor replacement prepared for a commercial refrigeration unit"),
+    ("job-16.jpg", "Two door stainless steel glass chiller serviced at a shop front"),
+    ("job-17.jpg", "Copper refrigeration pipe run removed for leak repair"),
+    ("job-18.jpg", "Evaporator coil inside a commercial fridge being cleaned and tested"),
+    ("job-19.jpg", "Chiller cabinet interior with evaporator panel removed for repair"),
+    ("job-20.jpg", "Dirty condenser coil and fan on a commercial fridge - the usual cause of overheating"),
+    ("job-21.jpg", "Refrigerator base panel removed to reach the compressor"),
+    ("job-22.jpg", "Domestic style fridge door gasket and shelf repair"),
+    ("job-23.jpg", "Double door refrigerator lit up and running after repair"),
+    ("job-24.jpg", "Chest freezer compressor repair at a shop"),
+    ("job-25.jpg", "Condenser coil assembly for a chest freezer being repaired"),
+    ("job-26.jpg", "Stainless steel chiller with the electrical control box open"),
+    ("job-27.jpg", "Compressor and fan motor replacement with tool kit on site"),
+    ("job-28.jpg", "Two refrigeration control boards being diagnosed"),
+    ("job-29.jpg", "Gold frame glass door display freezer serviced at a retail shop"),
+    ("job-30.jpg", "Side condenser fan replacement on a commercial refrigerator"),
+]
+
+
+# ---------------------------------------------------------------- area pages
+# One page per district, each with its own copy. Do NOT template-swap the city
+# name into identical paragraphs — Google treats that as a doorway page.
+AREAS = [
+    dict(
+        slug="fridge-repair-kepong", name="Kepong",
+        subs=["Kepong Baru", "Jinjang", "Metro Prima", "Bandar Menjalara", "Sri Damansara", "Desa ParkCity", "Kepong Industrial Area"],
+        intro=[
+            "Kepong is a working commercial district in the north of Kuala Lumpur, and it shows in the refrigeration we get called out to. The shoplots along Kepong Baru and Metro Prima run old glass-door beverage chillers that have been in service for years, the food courts run chest freezers at full load all day, and the industrial units off Kepong Industrial Area run four-door kitchen chillers that never get a proper cleaning.",
+            "That mix matters. A display chiller in a busy drinks shop fails on gaskets and airflow. A chest freezer in a food court fails on a packed condenser. A four-door kitchen chiller fails on grease. We carry the parts for all three and repair on site rather than pulling your cabinet out of the shop.",
+            "Kepong also has a lot of shophouse premises where the refrigeration sits in a tight back lane with poor ventilation — we see overheating-related compressor failures here more than in newer commercial centres, simply because the unit has nowhere to reject heat.",
+        ],
+        bm="Kami membaiki peti sejuk komersial di Kepong, Jinjang, Metro Prima, Bandar Menjalara dan kawasan sekitarnya. Juruteknik datang ke premis anda, periksa dahulu, dan beri sebut harga sebelum kerja bermula. Kami uruskan peti sejuk pamer, chiller dapur, chest freezer dan pembaikan kebocoran gas.",
+        faq=[
+            ("Do you cover Kepong, Jinjang and Metro Prima?",
+             "Yes — Kepong and the surrounding shoplot areas including Jinjang, Metro Prima, Bandar Menjalara and Sri Damansara. Message us on WhatsApp with your address and we will confirm the slot."),
+            ("My shop in Kepong has an old glass-door drinks chiller that keeps fogging up. Can it be repaired?",
+             "Usually yes. Fogging on an older glass-door unit is normally the door gasket gone hard or the anti-condensation heater failed — both are repairable on site and cheaper than replacing a working cabinet."),
+            ("Do you service the four-door kitchen fridges in Kepong Industrial Area?",
+             "Yes, including the grease-packed condenser problem those units get. A condenser that has never been cleaned forces the compressor to run hot, which is why so many of them fail early."),
+            ("Berapa lama untuk datang ke Kepong?",
+             "Hubungi kami di WhatsApp dengan lokasi anda. Kami akan maklumkan slot terawal yang ada pada hari tersebut."),
+        ],
+    ),
+    dict(
+        slug="fridge-repair-cheras", name="Cheras",
+        subs=["Cheras Selatan", "Taman Connaught", "Cheras Perdana", "Bandar Tun Hussein Onn", "Mahkota Cheras", "Alam Damai", "Sri Petaling"],
+        intro=[
+            "Cheras is one of the densest residential and commercial belts in Kuala Lumpur, and the refrigeration load follows the population. Kopitiam, bakery, mini market, chap fan shop, dessert shop — most of these run at least one display chiller and one chest freezer, often both bought second-hand.",
+            "Second-hand cabinets are where most of our Cheras calls start. A used display chiller sold without a service history usually arrives with a tired gasket, a condenser that has never been cleaned, and a refrigerant charge that is already slightly low. It works for a few months and then stops holding temperature during the busiest part of the day.",
+            "We repair on site across Cheras, from Taman Connaught through Bandar Tun Hussein Onn and Mahkota Cheras. For bakery and cake shops we treat the showcase as a priority, because fogged glass costs sales immediately even when the cabinet is technically still cooling.",
+        ],
+        bm="Perkhidmatan pembaikan peti sejuk komersial untuk kedai makan, kedai kek, mini market dan kedai runcit di seluruh Cheras. Kami baiki peti sejuk pamer yang berkabus, chiller yang tidak sejuk, dan chest freezer yang tidak beku. Harga disebut dahulu sebelum kerja dijalankan.",
+        faq=[
+            ("Can you repair a second-hand display chiller I bought in Cheras?",
+             "Yes, and it is usually worth it. Used cabinets normally need a gasket, a condenser clean and a correct refrigerant charge — far less than the price of a new showcase."),
+            ("My bakery showcase in Taman Connaught fogs up every morning. Is that fixable?",
+             "Yes. Morning fogging is the classic sign of a failed anti-condensation heater or a gasket that no longer seals. We check both, plus the drain, in one visit."),
+            ("Do you cover Bandar Tun Hussein Onn and Mahkota Cheras?",
+             "Yes, the whole Cheras belt including Cheras Selatan, Cheras Perdana, Alam Damai and Sri Petaling."),
+            ("Ada servis untuk peti sejuk pamer kek yang berkabus?",
+             "Ada. Kabus pada kaca biasanya disebabkan elemen anti-kabus rosak atau getah pintu tidak rapat lagi. Kedua-duanya boleh dibaiki di premis anda."),
+        ],
+    ),
+    dict(
+        slug="fridge-repair-petaling-jaya", name="Petaling Jaya",
+        subs=["SS2", "Damansara Utama", "Kota Damansara", "Section 13", "Section 14", "Taman Megah", "Sea Park", "Kelana Jaya"],
+        intro=[
+            "Petaling Jaya splits into two very different refrigeration problems. In the commercial and office areas — Section 13, Section 14, Kelana Jaya — the equipment is usually newer, better specified, and the faults are electrical: control boards, sensors, inverter compressors. In the older shoplot food areas like SS2, Sea Park and Taman Megah, it is the opposite: solid old cabinets with mechanical faults, worn gaskets and condensers nobody has cleaned in years.",
+            "That difference changes how we diagnose. An inverter unit throwing a fault code needs the board read and the sensor values checked, not a gas top-up. An old mechanical cabinet that stopped cooling usually needs the circuit pressure-tested and the gasket replaced before anything else.",
+            "We work across PJ on site, including cake shops and bakeries around SS2 and Damansara Utama where the display showcase is the main selling surface.",
+        ],
+        bm="Pembaikan peti sejuk komersial di Petaling Jaya termasuk SS2, Damansara Utama, Kota Damansara, Section 13, Taman Megah dan Kelana Jaya. Kami baiki chiller pamer, peti sejuk dapur empat pintu, dan freezer. Juruteknik datang ke premis, bukan anda yang hantar unit ke bengkel.",
+        faq=[
+            ("My fridge in PJ shows a fault code on the control panel. Can you diagnose it?",
+             "Yes. On newer inverter units a fault code points to a sensor, board or compressor drive — we read the code and test the actual circuit rather than guessing from the display."),
+            ("Do you repair the old display chillers in SS2 and Sea Park shoplots?",
+             "Yes. Those older mechanical cabinets are usually a gasket, thermostat or refrigerant leak — all repairable, and worth repairing because the cabinet body outlasts modern units."),
+            ("Do you cover Kota Damansara and Damansara Utama?",
+             "Yes, and the rest of PJ including Section 13, Section 14, Taman Megah and Kelana Jaya."),
+            ("Peti sejuk saya keluar kod error. Boleh periksa?",
+             "Boleh. Kami akan baca kod tersebut dan uji litar sebenar — sensor, papan kawalan atau pemampat — sebelum cadangkan pembaikan."),
+        ],
+    ),
+    dict(
+        slug="fridge-repair-subang-jaya", name="Subang Jaya",
+        subs=["SS15", "USJ", "Bandar Sunway", "Putra Heights", "Subang Permai", "USJ Taipan"],
+        intro=[
+            "Subang Jaya runs on food and beverage. The SS15 and Taipan commercial areas, plus Bandar Sunway next door, are packed with cafes, bubble tea shops, dessert outlets and restaurants — and almost every one of them depends on a glass-door beverage chiller and a display cabinet that has to look right, not just run cold.",
+            "The pattern we see most here is a cabinet that is still cooling but no longer presentable: condensation on the glass, warm bottom shelves, lighting half dead. In a cafe that is a sales problem before it is a refrigeration problem, so we treat airflow, gaskets and lighting as part of the same repair.",
+            "We also cover the USJ residential shoplots and Putra Heights, where smaller outlets run undercounter chillers and chest freezers where the fault is usually gas or a condenser that has never been cleaned.",
+        ],
+        bm="Servis pembaikan peti sejuk untuk kafe, kedai minuman dan restoran di Subang Jaya, Bandar Sunway, USJ dan Putra Heights. Kami baiki peti sejuk pamer yang berkabus, chiller minuman, dan freezer yang tidak sejuk. Datang ke premis anda.",
+        faq=[
+            ("Do you repair the glass-door beverage chillers used in SS15 cafes?",
+             "Yes, and those are usually a gasket, airflow or lighting fault rather than a compressor. We check all three because a cabinet that looks wrong loses sales even while it is cooling."),
+            ("My bubble tea shop chiller has a warm bottom shelf. What causes that?",
+             "Almost always airflow — a weak evaporator fan or product stacked past the air return. Turning the thermostat down only freezes the top shelf and makes it worse."),
+            ("Do you cover Bandar Sunway and Putra Heights?",
+             "Yes. Subang Jaya, USJ, SS15, Taipan, Bandar Sunway, Putra Heights and Subang Permai."),
+            ("Boleh baiki peti sejuk pamer di kedai saya di USJ?",
+             "Boleh. Kami periksa kaca berkabus, suhu rak bawah dan lampu dalam satu lawatan."),
+        ],
+    ),
+    dict(
+        slug="fridge-repair-klang", name="Klang",
+        subs=["Bukit Tinggi", "Bandar Botanic", "Setia Alam", "Meru", "Kapar", "Port Klang", "Taman Sentosa"],
+        intro=[
+            "Klang is a port and industrial city, and its refrigeration reflects that. Cold storage, seafood traders, provision shops and wet-market suppliers around Port Klang and Meru put far harder hours on a freezer than a cafe ever will — doors open constantly, ambient humidity is high, and the equipment is often running at maximum capacity for twelve hours a day.",
+            "That environment produces a particular failure pattern: condenser coils clogged with salt air and dust, chest freezers that ice up around the lid because the gasket has gone, and compressors that fail from running non-stop rather than from any single electrical fault.",
+            "We repair across Klang including Bukit Tinggi, Bandar Botanic, Setia Alam and Taman Sentosa, on site, with the leak testing and charging equipment needed for a proper gas repair rather than a top-up.",
+        ],
+        bm="Pembaikan peti sejuk komersial dan freezer di Klang, Bukit Tinggi, Bandar Botanic, Setia Alam, Meru dan Port Klang. Kami baiki freezer yang tidak beku, chiller yang tidak sejuk dan kebocoran gas. Pemeriksaan di premis anda.",
+        faq=[
+            ("My chest freezer in Port Klang ices up around the lid every few weeks. Why?",
+             "Warm humid air is getting past the lid gasket. In coastal Klang that happens fast. We replace the gasket and check the lid alignment; if it returns, the defrost side needs checking."),
+            ("Do you handle seafood and cold storage freezers in Klang?",
+             "Yes. Those units run harder than most, so we prioritise condenser condition and compressor loading rather than just topping up gas."),
+            ("Do you cover Setia Alam, Meru and Kapar?",
+             "Yes — Klang island and the surrounding areas including Bukit Tinggi, Bandar Botanic, Setia Alam, Meru, Kapar and Taman Sentosa."),
+            ("Freezer saya di Klang tidak cukup sejuk. Boleh datang periksa?",
+             "Boleh. Kami uji tekanan gas dan keadaan kondenser terlebih dahulu, kerana kedua-duanya punca biasa di kawasan ini."),
+        ],
+    ),
+    dict(
+        slug="fridge-repair-puchong", name="Puchong",
+        subs=["Bandar Puchong Jaya", "Puchong Utama", "Pusat Bandar Puchong", "Taman Kinrara", "Bandar Bukit Puchong", "Puchong Permai"],
+        intro=[
+            "Puchong grew fast, and a lot of its commercial refrigeration was installed at the same time and is now failing at the same time. The shoplots along Bandar Puchong Jaya and Puchong Utama are full of bakeries, cafe chains, steamboat restaurants and grocery outlets running equipment that is now six to ten years old.",
+            "At that age the failures cluster: door gaskets harden and stop sealing, condenser coils are blocked from never being cleaned, and the first refrigerant leaks appear at the flare joints. None of those are terminal — but left alone they turn into a burnt compressor, which is where the expensive bill comes from.",
+            "We repair on site across Puchong, including Taman Kinrara, Bandar Bukit Puchong and Puchong Permai, on fridges, display chillers and freezers.",
+        ],
+        bm="Servis pembaikan peti sejuk komersial di Puchong, Bandar Puchong Jaya, Puchong Utama, Taman Kinrara dan Bandar Bukit Puchong. Kami baiki chiller pamer, peti sejuk dapur dan chest freezer. Sebut harga diberikan sebelum kerja.",
+        faq=[
+            ("My Puchong shop fridge is about eight years old and no longer cold enough. Repair or replace?",
+             "Usually repair. At that age the common faults are gaskets, a blocked condenser and a slow refrigerant leak — all fixable. A cabinet only stops being worth repairing when the body or the evaporator is corroded through."),
+            ("Do you cover Taman Kinrara and Bandar Bukit Puchong?",
+             "Yes, all of Puchong including Puchong Jaya, Puchong Utama, Pusat Bandar Puchong, Kinrara and Puchong Permai."),
+            ("Can you service a steamboat restaurant's display chiller on a weekend?",
+             "Message us on WhatsApp with your location and the fault. We will tell you the earliest slot available — we do not promise a time we cannot keep."),
+            ("Peti sejuk lama saya sudah tidak sejuk. Masih boleh dibaiki?",
+             "Biasanya boleh. Punca biasa ialah getah pintu, kondenser kotor dan kebocoran gas perlahan. Kami periksa dahulu sebelum cadangkan penggantian."),
+        ],
+    ),
+]
+
+for a in AREAS:
+    PAGES.append(dict(
+        slug=a["slug"] + "/", out=a["slug"] + "/index.html",
+        title=f"Fridge Repair {a['name']} | Commercial Chiller &amp; Freezer Service | WAI COOL",
+        desc=f"Commercial fridge, display chiller and chest freezer repair in {a['name']}. On-site service, gas leak repair, compressor replacement. Quoted before work. Call 018-244 9286 (WAI).",
+        og_title=f"Fridge Repair {a['name']} | WAI COOL",
+        hero_eyebrow=f"Service Area — {a['name']}",
+        hero_h2=f"Fridge Repair in {a['name']}",
+        hero_slogan="We come to your premises. We quote before we start.",
+        hero_sub=f"Commercial fridges, display chillers and freezers across {a['name']}",
+        nav_active=a["slug"],
+        crumb=[("Home", "/"), ("Fridge Repair " + a["name"], None)],
+        faq=a["faq"],
+        sections=[
+            dict(kind="intro", id="page-intro", paras=a["intro"], my=a["bm"]),
+            dict(kind="links_sub", id="covered", h3=f"Areas We Cover In {a['name']}", subs=a["subs"]),
+            dict(kind="cards_small", id="what", h3="What We Repair Here",
+                 cards=[
+                     ("/commercial-fridge-repair/", "refrigerator", "Commercial Fridge Repair", "Upright, two-door, four-door and undercounter kitchen chillers."),
+                     ("/display-chiller-repair/", "store", "Display Chiller Repair", "Cake showcases, beverage glass-door chillers, deli counters."),
+                     ("/chest-freezer-repair/", "package", "Chest Freezer Repair", "Chest freezers and ice cream cabinets."),
+                     ("/fridge-gas-leak-repair/", "wind", "Gas Leak &amp; Top-Up", "Leak detection and correct refrigerant recharge."),
+                     ("/compressor-repair/", "settings", "Compressor Repair", "Testing, replacement, thermostat and control faults."),
+                 ]),
+            dict(kind="cta_mid", id="cta"),
+            dict(kind="imgs_strip", id="jobs", h3=f"Recent Work",
+                 note="Photos taken on the job. Customer premises are not named."),
+        ],
+    ))
+
+# area hub page
+PAGES.append(dict(
+    slug="fridge-repair-klang-valley/", out="fridge-repair-klang-valley/index.html",
+    title="Fridge Repair Klang Valley | Commercial Chiller &amp; Freezer Service | WAI COOL",
+    desc="Commercial fridge, display chiller and chest freezer repair across Klang Valley — Kuala Lumpur, Kepong, Cheras, Petaling Jaya, Subang Jaya, Klang and Puchong. On-site. Call 018-244 9286 (WAI).",
+    og_title="Fridge Repair Klang Valley | WAI COOL",
+    hero_eyebrow="Service Area",
+    hero_h2="Commercial Fridge Repair Across Klang Valley",
+    hero_slogan="Kuala Lumpur, Selangor — we come to you.",
+    hero_sub="Pick your area below",
+    nav_active="fridge-repair-klang-valley",
+    crumb=[("Home", "/"), ("Fridge Repair Klang Valley", None)],
+    faq=[
+        ("Which areas of Klang Valley do you cover?",
+         "Kuala Lumpur and Selangor — specifically Kepong, Cheras, Petaling Jaya, Subang Jaya, Klang and Puchong, plus the surrounding shoplot areas named on each district page. Message us on WhatsApp with your address if you are unsure."),
+        ("Do you charge for travel within Klang Valley?",
+         "We inspect and quote before any work starts. Tell us your location on WhatsApp and we will confirm the arrangement for your area before we come."),
+        ("Do you come to my shop, or do I need to send the fridge to a workshop?",
+         "We come to you. Commercial fridges, display chillers and chest freezers are repaired on site at your premises."),
+        ("Kawasan mana yang anda liputi?",
+         "Kuala Lumpur dan Selangor — Kepong, Cheras, Petaling Jaya, Subang Jaya, Klang dan Puchong. Hubungi WhatsApp dengan alamat anda untuk pengesahan."),
+    ],
+    sections=[
+        dict(kind="intro", id="page-intro",
+             paras=[
+                "Commercial refrigeration is a Klang Valley problem more than anywhere else in Malaysia: dense shoplots, cafes and kitchens running equipment hard, in heat and humidity, on cabinets that are often a decade old. We repair fridges, display chillers and freezers on site across the valley.",
+                "Choose your district below. Each page explains what we actually find in that area — because a chest freezer in Port Klang and a cake showcase in SS2 fail for completely different reasons.",
+             ],
+             my="Khidmat pembaikan peti sejuk komersial di seluruh Lembah Klang. Juruteknik datang ke premis anda, memeriksa kerosakan, dan memberi sebut harga sebelum kerja dimulakan."),
+        dict(kind="area_grid", id="districts", h3="Choose Your Area",
+             areas=[
+                 ("fridge-repair-kepong", "Kepong", "Kepong Baru, Jinjang, Metro Prima, Menjalara, Sri Damansara"),
+                 ("fridge-repair-cheras", "Cheras", "Taman Connaught, Tun Hussein Onn, Mahkota Cheras, Sri Petaling"),
+                 ("fridge-repair-petaling-jaya", "Petaling Jaya", "SS2, Damansara Utama, Kota Damansara, Section 13, Kelana Jaya"),
+                 ("fridge-repair-subang-jaya", "Subang Jaya", "SS15, USJ, Bandar Sunway, Putra Heights"),
+                 ("fridge-repair-klang", "Klang", "Bukit Tinggi, Bandar Botanic, Setia Alam, Meru, Port Klang"),
+                 ("fridge-repair-puchong", "Puchong", "Puchong Jaya, Puchong Utama, Kinrara, Bukit Puchong"),
+             ]),
+        dict(kind="cta_mid", id="cta"),
+    ],
+))
+
+
 ALL_SERVICES = [
     ("commercial-fridge-repair", "/commercial-fridge-repair/", "Commercial Fridge Repair"),
     ("display-chiller-repair", "/display-chiller-repair/", "Display Chiller Repair"),
@@ -512,7 +765,7 @@ def header():
        <p class="text-xl font-extrabold text-[#1a237e] header-company" id="company-name">WAI COOL</p>
        <p class="text-xs sm:text-sm font-semibold text-gray-700 tracking-wide header-address">REFRIGERATION SERVICE</p>
        <p class="text-xs text-gray-500 mt-1 header-sub">Commercial Fridge &bull; Chiller &bull; Freezer</p>
-       <p class="text-xs text-gray-500 mt-1 header-sub">Serving {AREA}</p>
+       <p class="text-xs text-gray-500 mt-1 header-sub">Serving Klang Valley</p>
       </div>
      </a>
      <div class="header-phone-wrapper text-right">
@@ -550,6 +803,20 @@ def render_section(s):
     <h3 class="text-2xl font-bold text-[#1a237e] mb-3">{s["h3"]}</h3>
     <p class="text-gray-600 text-sm mb-6">{s["lead"]}</p>
     <div id="{sid}" class="grid grid-cols-1 sm:grid-cols-2 gap-4">{cards}</div>
+   </section>'''
+
+    if k == "gallery":
+        tiles = "".join(
+            f'<figure class="rounded-lg overflow-hidden bg-gray-200 aspect-square">'
+            f'<img src="/assets/jobs/{f}" alt="{alt}" width="320" height="320" loading="lazy" class="w-full h-full object-cover"></figure>'
+            for f, alt in JOBS)
+        return f'''<section class="bg-white px-6 py-10">
+    <div class="max-w-5xl mx-auto">
+     <h3 class="text-2xl font-bold text-[#1a237e] mb-3">{s["h3"]}</h3>
+     <p class="text-gray-600 text-sm mb-6">{s["lead"]}</p>
+     <div id="{sid}" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-2">{tiles}</div>
+     <p class="text-gray-500 text-xs mt-4 italic">{s["note"]}</p>
+    </div>
    </section>'''
 
     if k == "equipment":
@@ -631,6 +898,59 @@ def render_section(s):
     </div>
    </section>'''
 
+    if k == "links_sub":
+        chips = "".join(f'<span class="bg-white rounded-lg px-3 py-2 border border-gray-200 text-sm">{x}</span>' for x in s["subs"])
+        return f'''<section class="bg-gray-50 px-6 py-8">
+    <div class="max-w-4xl mx-auto">
+     <h3 class="text-xl font-bold text-[#1a237e] mb-3">{s["h3"]}</h3>
+     <div id="{sid}" class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-gray-700">{chips}</div>
+     <p class="text-gray-500 text-xs mt-3">Outside these areas? Message us on WhatsApp and we will confirm.</p>
+    </div>
+   </section>'''
+
+    if k == "cards_small":
+        cards = "".join(
+            f'<a href="{h}" class="block rounded-lg bg-white p-4 border border-gray-200 hover:border-[#1a237e] hover:shadow transition">'
+            f'<div class="flex items-center gap-2 mb-1"><i data-lucide="{ic}" style="width:18px;height:18px;color:#1a237e"></i>'
+            f'<p class="font-bold text-[#1a237e] text-sm">{t}</p></div>'
+            f'<p class="text-gray-600 text-xs leading-relaxed">{b}</p></a>'
+            for h, ic, t, b in s["cards"])
+        return f'''<section class="max-w-4xl mx-auto px-6 py-10">
+    <h3 class="text-2xl font-bold text-[#1a237e] mb-5">{s["h3"]}</h3>
+    <div id="{sid}" class="grid grid-cols-1 sm:grid-cols-2 gap-3">{cards}</div>
+   </section>'''
+
+    if k == "imgs_strip":
+        pick = JOBS[:10]
+        tiles = "".join(
+            f'<figure class="rounded-lg overflow-hidden bg-gray-200 aspect-square">'
+            f'<img src="/assets/jobs/{f}" alt="{alt}" width="320" height="320" loading="lazy" class="w-full h-full object-cover"></figure>'
+            for f, alt in pick)
+        return f'''<section class="bg-gray-50 px-6 py-10">
+    <div class="max-w-4xl mx-auto">
+     <h3 class="text-xl font-bold text-[#1a237e] mb-4">{s["h3"]}</h3>
+     <div id="{sid}" class="grid grid-cols-3 sm:grid-cols-5 gap-2">{tiles}</div>
+     <p class="text-gray-500 text-xs mt-3 italic">{s["note"]}</p>
+    </div>
+   </section>'''
+
+    if k == "area_grid":
+        items = "".join(
+            f'<a href="/{slug}/" class="block rounded-xl bg-gray-50 p-5 border border-gray-200 hover:border-[#1a237e] hover:shadow-md transition">'
+            f'<div class="flex items-center justify-between mb-1"><p class="font-bold text-[#1a237e] text-lg">{name}</p>'
+            f'<i data-lucide="arrow-right" style="width:18px;height:18px;color:#1a237e"></i></div>'
+            f'<p class="text-gray-600 text-xs leading-relaxed">{sub}</p></a>'
+            for slug, name, sub in s["areas"])
+        more = ""
+        if s.get("more_href"):
+            more = (f'<p class="mt-5 text-sm"><a href="{s["more_href"]}" class="font-bold text-[#1a237e] underline">'
+                    f'{s["more_text"]} &rarr;</a></p>')
+        return f'''<section class="max-w-4xl mx-auto px-6 py-10">
+    <h3 class="text-2xl font-bold text-[#1a237e] mb-5">{s["h3"]}</h3>
+    <div id="{sid}" class="grid grid-cols-1 sm:grid-cols-2 gap-4">{items}</div>
+    {more}
+   </section>'''
+
     if k == "links":
         chips = "".join(f'<span class="bg-white rounded-lg px-3 py-2 border border-gray-200 text-sm">{a}</span>' for a in s["areas"])
         return f'''<section class="max-w-4xl mx-auto px-6 py-10">
@@ -660,10 +980,15 @@ def faq_html(p):
 
 def footer():
     svc = "".join(f'<a href="{h}" class="hover:underline">{t}</a>' for _, h, t in ALL_SERVICES)
+    area_links = ('<a href="/fridge-repair-klang-valley/" class="hover:underline font-bold">Klang Valley</a>'
+                  + "".join(
+        f'<a href="/{a["slug"]}/" class="hover:underline">Fridge Repair {a["name"]}</a>'
+        for a in AREAS))
     return f'''<footer class="bg-[#1a237e] text-white py-10 px-6 text-center">
     <p class="font-bold text-lg mb-1" id="footer-company">WAI COOL REFRIGERATION SERVICE</p>
     <p class="text-blue-200 text-xs mb-3">Commercial Fridge &bull; Display Chiller &bull; Chest Freezer &bull; Gas Leak &bull; Compressor</p>
     <div class="text-blue-200 text-xs mb-4 flex flex-wrap items-center justify-center gap-x-3 gap-y-2">{svc}</div>
+    <div class="text-blue-200 text-xs mb-4 flex flex-wrap items-center justify-center gap-x-3 gap-y-2">{area_links}</div>
     <p class="text-blue-200 text-sm mb-2">Serving {AREA}</p>
     <p class="text-blue-200 text-xs mb-4">Cheras &bull; Ampang &bull; Puchong &bull; Subang Jaya &bull; Petaling Jaya &bull; Shah Alam &bull; Klang &bull; Kajang &bull; Seri Kembangan &bull; Balakong</p>
     <p class="text-blue-200 text-xs mb-4 italic">Servis peti sejuk komersial &bull; Baiki chiller &bull; Freezer tidak sejuk &bull; Tambah gas peti sejuk</p>
